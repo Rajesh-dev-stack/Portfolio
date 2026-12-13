@@ -1,158 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="stylesheet.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head>
-<body>
-    <header>
-        <nav class="navbar">
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#achievements">Achievements</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <main>
-        <section id="hero" class="hero-section">
-            <div class="hero-content">
-                <img src="1000037126.png" alt="Photo" class="profile-photo">
-                <h2>Rajesh Das</h2>
-                <p class="tagline"> Backend & Python Developer</p>
-            </div>
-        </section>
-
-        <section id="about" class="about-section">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <p>Hi, I am Rajesh, a 2nd Year Bachalor Of Computer Application (BCA Hons.) student at Brainware University.</p>
-                
-                <p>I am from West Midnapore. I have Completed my 10th board examination from Dasagram S.S Sikshasadan and 12th board from Chandkuri Union High School. And my Future goal to become a A.I Engineer.</p>
-                
-                <p>Skilled in C Programming, python & Web Tech. Interested about Generative AI, ML/DL & Data Science. Passionate about turning ideas into code.</p>
-                <p>Currently building foundational AI skills to pursue global opportunities in GenAI and ML Engineering.</p>
-                
-                <p></p>
-            </div>
-        </section>
-
-        <section id="skills" class="skills-section">
-            <h2>My Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-item">
-                    <h3>Frontend Development</h3>
-                    <ul>
-                        <li>HTML, CSS & JavaScript</li>
-            
-                    </ul>
-                </div>
-                <div class="skill-item">
-                    <h3>Backend Development</h3>
-                    <ul>
-                        <li>C Programming</li>
-                        <li>Python (Numpy & Pandas)</li>
-                        <li>Database Management system (SQL)</li>
-                        <li>Node.JS & Flask</li>
-                        <li>MongoDB & Pymongo</li>
-                        <li>FastAPI</li>
-                        
-                    </ul>
-                </div>
-                <div class="skill-item">
-                    <h3>Tools & Others</h3>
-                    <ul>
-                        <li>GitHub</li>
-                        <li>VS Code, DEV C++</li>
-                        <li>Google Colab</li>
-                        <li>Cursor</li>
-                        <li>Google Antigravity</li>
-                        <li>LeetCode</li>
-                        
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="achievements" class="achievements-section">
-            <h2>My Achievements</h2>
-            <div class="achievement-grid">
-                <div class="achievement-item">
-                    <img src="IMG_20250607_204810.jpg" alt="Achievement">
-                    <h3>Tech Fest (TEXIBITION 2K25)</h3>
-        <img src="Python Certificate_page-0001.jpg" alt="Achievement">
-                    <h3>Python Completion Certificate By GeeksforGeeks</h3>
-                    <img src="8592618_89619811751984954908_page-0001.jpg" alt="Achievement">
-                    <h3>Introduction to Generative AI By Google Cloud</h3>
-                    
-                    <img src="Intro to AI.jpg" alt="Achievement">
-                    <h3>Introduction to Artificial Intelligence By Simplilearn</h3>
-                     <img src="numpy.jpg" alt="Achievement">
-                    <h3>Introduction to Numpy By Simplilearn</h3>
-                    <img src="AI Studio.jpg" alt="Achievement">
-                    <h3>Introduction to Gen AI Studio (Vertex AI) By Google Cloud</h3>
-                    <img src="pandas.jpg" alt="Achievement">
-                    <h3>Python Pandas basics By Simplilearn</h3>
-
-                    <img src="math.jpg" alt="Achievement">
-                    <h3>Mathematics for Machine Learning By Simplilearn</h3>
-                </div>
-
-        </section>
-
-        <section id="contact" class="contact-section">
-            <h2>Get in Touch</h2>
-            <div class="contact-info">
-                <p><i class="fas fa-envelope"></i> Email: <a href="mailto:rajesh.professional817@gmail.com">rajesh.professional817@gmail.com</a></p>
-                <p><i class="fas fa-phone"></i> Phone: <a href="tel:+911234567890">+91 7679879681</a></p>
-            </div>
-            <div class="contact-form-container">
-                <h3>Send me a message!</h3>
-                <form id="contactForm">
-                    <div class="form-group">
-                        <label for="viewerName">Your Name:</label>
-                        <input type="text" id="viewerName" name="viewerName" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="viewerEmail">Your Email:</label>
-                        <input type="email" id="viewerEmail" name="viewerEmail">
-                    </div>
-                    <div class="form-group">
-                        <label for="viewerPhone">Your Phone Number:</label>
-                        <input type="tel" id="viewerPhone" name="viewerPhone">
-                    </div>
-                    <div class="form-group">
-                        <label for="viewerMessage">Your Message:</label>
-                        <textarea id="viewerMessage" name="viewerMessage" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="submit-button">Send Message</button>
-                    <p id="formMessage" class="form-message"></p>
-                </form>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="social-media">
-            <a href="https://www.linkedin.com/in/dev-virtuoso" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.instagram.com/dev_virtuoso" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://wa.me/7679879681" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-            
-        </div>
-        
-    </footer>
-
-    <script src="script.js"></script>
-        
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.svg" />
+    <title>Rajesh Das | Full-Stack Developer &amp; AI/ML</title>
+    <meta
+      name="description"
+      content="Portfolio of Rajesh Das, a BCA student and developer building full-stack applications, machine learning models and generative AI solutions."
+    />
+    <meta
+      property="og:title"
+      content="Rajesh Das | Full-Stack Developer &amp; AI/ML"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="Explore my software projects, experience and education in Kolkata, India."
+    />
+    <meta property="og:image" content="/social.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.theme ||
+          (matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
-
-
-
-
-
