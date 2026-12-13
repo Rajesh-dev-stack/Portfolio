@@ -1,5 +1,5 @@
 export const profile = {
-  name: "Rajesh Das",
+  name: "Rajesh",
   role: "Full-Stack Developer | Python & AI/ML",
   city: "Kolkata, West Bengal, India",
   email: "rajesh.professional817@gmail.com",
