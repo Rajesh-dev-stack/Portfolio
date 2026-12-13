@@ -1,4 +1,4 @@
-import { useRef, useState, type ReactNode } from "react";
+import { useRef, useState } from "react";
 import {
   ArrowUpRight,
   ExternalLink,
@@ -9,19 +9,10 @@ import {
   Maximize2,
 } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
-import { projects, type Project } from "../data/projects";
-import { certificates, type Certificate } from "../data/certificates";
-
-function Detail({
-  label,
-  title,
-  children,
-}: {
-  label: string;
-  title: string;
-  children: ReactNode;
-}) {
-  const dialog = useRef<HTMLDialogElement>(null);
+import { projects } from "../data/projects";
+import { certificates } from "../data/certificates";
+function Detail({ label, title, children }) {
+  const dialog = useRef(null);
   const [open, set] = useState(false);
   const reduce = useReducedMotion();
   return (
@@ -68,13 +59,7 @@ function Detail({
     </>
   );
 }
-function Photo({
-  item,
-  full = false,
-}: {
-  item: Project | Certificate;
-  full?: boolean;
-}) {
+function Photo({ item, full = false }) {
   const [failed, set] = useState(false);
   const project = "alt" in item;
   const url =
@@ -97,7 +82,7 @@ function Photo({
     />
   );
 }
-function Links({ p }: { p: Project }) {
+function Links({ p }) {
   return (
     <>
       {p.demo && (
@@ -123,7 +108,7 @@ function Links({ p }: { p: Project }) {
     </>
   );
 }
-function Tags({ p }: { p: Project }) {
+function Tags({ p }) {
   return (
     <div className="flex flex-wrap gap-2">
       {p.stack.map((s) => (
@@ -134,7 +119,7 @@ function Tags({ p }: { p: Project }) {
     </div>
   );
 }
-function ProjectCard({ p }: { p: Project }) {
+function ProjectCard({ p }) {
   return (
     <article className="card flex flex-col">
       <div className="screen">
@@ -198,7 +183,7 @@ export function Projects() {
     </section>
   );
 }
-function Zoom({ c }: { c: Certificate }) {
+function Zoom({ c }) {
   const [zoom, set] = useState(1);
   return (
     <>

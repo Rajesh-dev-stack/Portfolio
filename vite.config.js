@@ -9,6 +9,14 @@ const host =
     : "");
 const base = host ? new URL(host).origin : "";
 export default defineConfig({
+  // Allow JSX in the portfolio’s JavaScript files during development and production builds.
+  esbuild: {
+    loader: "jsx",
+    exclude: [],
+    include: /\/src\/.*\.js$/,
+    jsx: "automatic",
+  },
+  optimizeDeps: { esbuildOptions: { loader: { ".js": "jsx" } } },
   plugins: [
     react(),
     tailwind(),

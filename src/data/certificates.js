@@ -1,12 +1,4 @@
-export interface Certificate {
-  title: string;
-  issuer: string;
-  category: string;
-  image: string;
-  date?: string;
-  verify?: string;
-}
-export const certificates: Certificate[] = [
+export const certificates = [
   {
     title: "Python Full Course Online - Complete Beginner to Advanced",
     issuer: "GeeksforGeeks",
