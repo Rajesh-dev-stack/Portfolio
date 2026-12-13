@@ -16,12 +16,12 @@ export function Header() {
   const [dark, setDark] = useState(
     document.documentElement.dataset.theme === "dark",
   );
-  const menu = useRef<HTMLButtonElement>(null);
+  const menu = useRef(null);
   useEffect(() => {
     function spy() {
       const found = sections.filter(
         (s) =>
-          document.getElementById(s.toLowerCase())!.getBoundingClientRect()
+          document.getElementById(s.toLowerCase()).getBoundingClientRect()
             .top <= 110,
       );
       setActive(

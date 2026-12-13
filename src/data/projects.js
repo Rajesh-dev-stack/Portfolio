@@ -1,20 +1,5 @@
 import { profile } from "./profile";
-export interface Project {
-  name: string;
-  subtitle: string;
-  category: string;
-  summary: string;
-  problem: string;
-  implementation: string;
-  features: string[];
-  stack: string[];
-  repo: string;
-  demo?: string;
-  image: string;
-  alt: string;
-  note?: string;
-}
-export const projects: Project[] = [
+export const projects = [
   {
     name: "FinSmart",
     subtitle: "Digital Wallet & Expense Manager",
