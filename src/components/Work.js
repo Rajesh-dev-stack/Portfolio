@@ -73,12 +73,6 @@ function Photo({ item, full = false }) {
       alt={alt}
       onError={() => set(true)}
       src={url + (full ? "" : "-small") + ".webp"}
-      srcSet={
-        project && !full && item.image !== "shap"
-          ? url + "-small.webp 680w, " + url + ".webp 1360w"
-          : undefined
-      }
-      sizes="(max-width: 760px) 92vw, 540px"
     />
   );
 }
@@ -122,9 +116,6 @@ function Tags({ p }) {
 function ProjectCard({ p }) {
   return (
     <article className="card flex flex-col">
-      <div className="screen">
-        <Photo item={p} />
-      </div>
       <div className="p-5 sm:p-7 flex flex-col grow gap-4">
         <div>
           <small>{p.category}</small>
