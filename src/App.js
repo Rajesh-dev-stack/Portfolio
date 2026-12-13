@@ -223,9 +223,7 @@ export default function App() {
         <Contact />
       </main>
       <footer className="wrap links rule py-6">
-        <p className="mr-auto">
-          © {new Date().getFullYear()} {me.name}
-        </p>
+       
         <Social />
         <a href="#home">
           Back to top
