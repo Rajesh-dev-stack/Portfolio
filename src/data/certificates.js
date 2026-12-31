@@ -14,4 +14,10 @@ export const certificates = [
     image: "niit",
     date: "20 Nov 2026",
   },
+  {
+    title: "Build with Codex",
+    issuer: "GeeksforGeeks",
+    category: "Project completion",
+    image: "build-with-codex",
+  },
 ];

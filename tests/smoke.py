@@ -29,7 +29,8 @@ with sync_playwright() as p:
                 assert a.get_attribute('aria-current') == 'location', a.inner_text()
                 if w < 1000:
                     assert not a.is_visible()
-            assert t.locator('#certificates article').count() == 2
+            assert t.locator('#certificates article').count() == 3
+            assert 'Build with Codex' in t.locator('#certificates').inner_text()
             assert 'Cyber Smart AI Prime' in t.locator('#certificates').inner_text()
             assert 'Python Full Course' in t.locator('#certificates').inner_text()
             for i, d in enumerate(t.locator('.action').all()):
