@@ -221,7 +221,7 @@ export function Certificates() {
     <section id="certificates">
       <h2>Selected Certifications</h2>
       <p className="lead">
-        Python programming and cybersecurity internship credentials.
+        Credentials in Python programming, cybersecurity and project development.
       </p>
       <div className="cards">
         {certificates.map((c) => (
